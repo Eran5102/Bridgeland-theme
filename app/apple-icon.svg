@@ -1,0 +1,12 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="180" rx="36" fill="#8B0000"/>
+  <g transform="translate(20, 40) scale(3.5)">
+    <path d="M2 25 Q 12 5, 20 25 Q 25 10, 38 25" stroke="white" stroke-width="2.5" fill="none"/>
+    <path d="M0 25 Q 20 -2, 40 25" stroke="white" stroke-width="3.5" fill="none"/>
+    <line x1="8" y1="18" x2="8" y2="25" stroke="white" stroke-width="1.8"/>
+    <line x1="13" y1="12" x2="13" y2="25" stroke="white" stroke-width="1.8"/>
+    <line x1="20" y1="5" x2="20" y2="25" stroke="white" stroke-width="1.8"/>
+    <line x1="27" y1="12" x2="27" y2="25" stroke="white" stroke-width="1.8"/>
+    <line x1="32" y1="18" x2="32" y2="25" stroke="white" stroke-width="1.8"/>
+  </g>
+</svg>
