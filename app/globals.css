@@ -1,26 +1,253 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* ==========================================================================
+   Bridgeland Advisors - Global Styles
+   Tailwind CSS v4 with @theme design tokens
+   ========================================================================== */
 
+/* --------------------------------------------------------------------------
+   Design System Tokens (Tailwind v4 @theme)
+   -------------------------------------------------------------------------- */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Colors */
+  --color-maroon: #8B0000;
+  --color-maroon-dark: #660000;
+  --color-maroon-light: #A31A1A;
+  --color-gold: #D4AF37;
+  --color-gold-light: #F4E4BC;
+  --color-footer: #454545;
+
+  /* Font families */
+  --font-heading: var(--font-source-serif), Georgia, serif;
+  --font-body: var(--font-source-sans), system-ui, sans-serif;
+  --font-accent: var(--font-inter), system-ui, sans-serif;
+
+  /* Extended shadows */
+  --shadow-card: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  --shadow-card-hover: 0 10px 25px -5px rgba(0, 0, 0, 0.12), 0 8px 10px -6px rgba(0, 0, 0, 0.06);
+  --shadow-nav: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-hero: 0 20px 40px rgba(0, 0, 0, 0.15);
+  --shadow-gold: 0 4px 14px rgba(212, 175, 55, 0.3);
+
+  /* Border radius */
+  --radius-card: 0.75rem;
+  --radius-button: 0.5rem;
+  --radius-pill: 9999px;
+  --radius-input: 0.375rem;
+
+  /* Animations */
+  --animate-fade-in: fade-in 0.6s ease-out;
+  --animate-slide-up: slide-up 0.6s ease-out;
+  --animate-slide-down: slide-down 0.4s ease-out;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-logo-scroll-top: logoScrollTop 30s linear infinite;
+  --animate-logo-scroll-bottom: logoScrollBottom 30s linear infinite;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* --------------------------------------------------------------------------
+   CSS Custom Properties (for non-Tailwind usage / WordPress theme parity)
+   -------------------------------------------------------------------------- */
+:root {
+  /* Colors */
+  --color-maroon: #8B0000;
+  --color-maroon-dark: #660000;
+  --color-maroon-light: #A31A1A;
+  --color-gold: #D4AF37;
+  --color-gold-light: #F4E4BC;
+  --color-footer: #454545;
+  --color-white: #FFFFFF;
+  --color-off-white: #FAFAFA;
+  --color-gray-50: #F9FAFB;
+  --color-gray-100: #F3F4F6;
+  --color-gray-200: #E5E7EB;
+  --color-gray-600: #4B5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1F2937;
+  --color-gray-900: #111827;
+
+  /* Fonts */
+  --font-heading-family: "Source Serif 4", "Source Serif Pro", Georgia, serif;
+  --font-body-family: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+  --font-accent-family: "Inter", system-ui, sans-serif;
+
+  /* Spacing */
+  --section-padding-y: 5rem;
+  --container-max-width: 1280px;
+  --nav-height: 80px;
+}
+
+/* --------------------------------------------------------------------------
+   Base Styles (inside @layer so Tailwind utilities can override)
+   -------------------------------------------------------------------------- */
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body-family);
+  background-color: var(--color-white);
+  line-height: 1.7;
+}
+
+/* --------------------------------------------------------------------------
+   Selection
+   -------------------------------------------------------------------------- */
+::selection {
+  background-color: var(--color-gold-light);
+  color: var(--color-maroon-dark);
+}
+
+/* --------------------------------------------------------------------------
+   Focus Styles
+   -------------------------------------------------------------------------- */
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Logo Carousel Animations
+   -------------------------------------------------------------------------- */
+@keyframes logoScrollTop {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes logoScrollBottom {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Dashboard Float Animation
+   -------------------------------------------------------------------------- */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Fade / Slide Animations
+   -------------------------------------------------------------------------- */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-down {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Custom Scrollbar
+   -------------------------------------------------------------------------- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-gray-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #9CA3AF;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-maroon);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #9CA3AF var(--color-gray-100);
+}
+
+/* --------------------------------------------------------------------------
+   Utility Classes (matching WordPress theme patterns)
+   -------------------------------------------------------------------------- */
+.section-padding {
+  padding-top: var(--section-padding-y);
+  padding-bottom: var(--section-padding-y);
+}
+
+.container-main {
+  max-width: var(--container-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* Gradient overlays matching WordPress theme */
+.gradient-maroon {
+  background: linear-gradient(135deg, var(--color-maroon) 0%, var(--color-maroon-dark) 100%);
+}
+
+.gradient-gold {
+  background: linear-gradient(135deg, var(--color-gold) 0%, var(--color-gold-light) 100%);
+}
+
+.gradient-hero {
+  background: linear-gradient(
+    135deg,
+    var(--color-maroon-dark) 0%,
+    var(--color-maroon) 50%,
+    var(--color-maroon-light) 100%
+  );
+}
+
+/* --------------------------------------------------------------------------
+   Print Styles
+   -------------------------------------------------------------------------- */
+@media print {
+  nav,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    font-size: 12pt;
+    color: #000;
+  }
 }

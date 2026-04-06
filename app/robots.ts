@@ -1,0 +1,13 @@
+import type { MetadataRoute } from "next";
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: {
+      userAgent: "*",
+      allow: "/",
+      disallow: ["/client-portal/", "/admin/", "/api/", "/auth/"],
+    },
+    sitemap: "https://www.bridgeland-advisors.com/sitemap.xml",
+    host: "https://www.bridgeland-advisors.com",
+  };
+}
