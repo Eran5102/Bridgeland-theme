@@ -39,7 +39,7 @@ export function generateMetadata(): Metadata {
   return {
     title: 'About Bridgeland Advisors',
     description:
-      'Founded to help early-stage companies navigate capital raising and company valuation. 15+ years of investment banking, corporate law, and strategic advisory experience.',
+      'Independent valuations for startups, growth companies and digital asset holders: 409A, company valuations, and digital asset and crypto valuation. 15+ years of investment banking, corporate law, and strategic advisory experience.',
   };
 }
 
@@ -70,7 +70,7 @@ const professionalBackground = [
     icon: BarChart3,
     title: 'Strategic Advisory & Valuation',
     description:
-      'Specialized expertise in business valuation, 409A compliance, and strategic advisory services. Proven track record of helping companies achieve successful capital raises, strategic exits, and compliance objectives.',
+      'Specialized expertise in business valuation, 409A compliance, digital asset valuation, and strategic advisory. Past engagements include supporting companies through capital raises, strategic exits, and compliance objectives.',
   },
 ];
 
@@ -108,7 +108,7 @@ const expertiseAreas = [
   { icon: Table2, label: 'Cap Table Design & Management' },
   { icon: Scale, label: 'Corporate Law & Securities' },
   { icon: Rocket, label: 'Strategic Planning & Growth' },
-  { icon: Coins, label: 'Private Placements & Capital Raising' },
+  { icon: Coins, label: 'Digital Asset & Crypto Valuation' },
   { icon: PieChart, label: 'Financial Modeling & Analysis' },
 ];
 
@@ -220,9 +220,10 @@ export default function AboutPage() {
             <div className="lg:col-span-2">
               <h1 className="text-4xl sm:text-5xl font-bold mb-4">About Bridgeland Advisors</h1>
               <p className="text-lg text-gray-600 mb-6">
-                Founded to help early-stage companies navigate capital raising and company valuation,
-                we bring 15+ years of investment banking, corporate law, and strategic advisory
-                experience to every engagement.
+                Bridgeland Advisors provides independent valuations for startups, growth companies and
+                digital asset holders, from 409A and company valuations to digital asset and crypto
+                valuation. We bring 15+ years of investment banking, corporate law, and strategic
+                advisory experience to every engagement.
               </p>
               <div className="flex flex-wrap gap-3">
                 <a
@@ -270,8 +271,9 @@ export default function AboutPage() {
               </div>
               <p className="text-gray-600">
                 To provide expert financial advisory services that empower early-stage companies to
-                make informed decisions, raise capital successfully, and achieve their strategic
-                growth objectives with confidence and precision.
+                make informed decisions with valuations that stand up to auditors, investors and tax
+                authorities, and achieve their strategic growth objectives with confidence and
+                precision.
               </p>
             </div>
 
@@ -323,6 +325,18 @@ export default function AboutPage() {
                 Eran Ben-Avi brings over 15 years of comprehensive experience in investment banking,
                 corporate law, corporate finance, strategy, M&A, and private placements to help
                 companies navigate complex financial decisions with precision and expertise.
+              </p>
+              <p className="text-gray-600 mb-6">
+                Eran is also the founder of{' '}
+                <a
+                  href={company.value8.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-maroon hover:underline"
+                >
+                  Value8
+                </a>
+                , an equity management platform with a free cap table for founders.
               </p>
 
               {/* Professional Background */}

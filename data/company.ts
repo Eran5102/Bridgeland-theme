@@ -47,6 +47,11 @@ export const company = {
     phone: '12153133224',
   },
 
+  value8: {
+    // Eran's equity management platform (free cap table for founders)
+    url: 'https://value8.ai',
+  },
+
   booking: {
     // Google Calendar booking page for a free 30-minute call
     url: 'https://calendar.app.google/rRGXySEKCZqLeRQ97',

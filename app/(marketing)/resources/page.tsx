@@ -6,7 +6,7 @@ import {
   TrendingUp,
   Gavel,
   BarChart3,
-  Handshake,
+  Coins,
   Droplets,
   FileText,
   Scale,
@@ -87,11 +87,13 @@ const guides = [
     btnClass: 'border-green-600 text-green-600 hover:bg-green-50',
   },
   {
-    Icon: Handshake,
-    label: 'Fundraising',
-    title: 'Capital Raising Best Practices',
+    Icon: Coins,
+    label: 'Digital Assets',
+    title: 'Crypto and Token Fair Value',
     description:
-      'Strategic guidance for successful fundraising rounds, investor targeting, pitch preparation, and term sheet negotiation.',
+      'How we test whether a token’s market is really active, place it in the fair value hierarchy, and apply marketability discounts.',
+    href: '/digital-asset-valuation',
+    cta: 'Learn More',
     color: 'text-sky-600',
     bg: 'bg-sky-100',
     btnClass: 'border-sky-600 text-sky-600 hover:bg-sky-50',
@@ -290,7 +292,7 @@ export default function ResourcesPage() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {guides.map(
-              ({ Icon, label, title, description, color, bg, btnClass }) => (
+              ({ Icon, label, title, description, color, bg, btnClass, href, cta }) => (
                 <div
                   key={title}
                   className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
@@ -310,11 +312,11 @@ export default function ResourcesPage() {
                     {description}
                   </p>
                   <Link
-                    href="/insights"
+                    href={href ?? '/insights'}
                     className={`inline-flex items-center gap-2 border-2 rounded-lg px-4 py-2 text-sm font-semibold transition-colors duration-200 ${btnClass}`}
                   >
                     <ArrowRight className="w-4 h-4" />
-                    Read Guide
+                    {cta ?? 'Read Guide'}
                   </Link>
                 </div>
               ),
