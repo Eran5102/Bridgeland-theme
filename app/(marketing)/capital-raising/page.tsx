@@ -191,19 +191,6 @@ const pricingTiers = [
       'Due diligence management',
     ],
   },
-  {
-    name: 'Success Fee Model',
-    price: '2-4%',
-    priceEnd: 'of funds raised',
-    popular: false,
-    features: [
-      'No upfront fees',
-      'Aligned incentives',
-      'Full service engagement',
-      'Success-based payment',
-      'Series A/B rounds',
-    ],
-  },
 ];
 
 const successStories = [
@@ -449,7 +436,7 @@ export default function CapitalRaisingPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
             {pricingTiers.map((tier) => (
               <div
                 key={tier.name}
