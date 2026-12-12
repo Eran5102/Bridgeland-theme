@@ -26,8 +26,8 @@ export const navigation: NavItem[] = [
         href: '/waterfall-analysis',
       },
       {
-        label: 'Capital Raising',
-        href: '/capital-raising',
+        label: 'Digital Assets',
+        href: '/digital-asset-valuation',
       },
       {
         label: 'Calculators',
@@ -62,7 +62,7 @@ export const footerServices = [
   { label: 'Company Valuation', href: '/company-valuation' },
   { label: 'Startup Valuation', href: '/startup-valuation' },
   { label: 'Waterfall Analysis', href: '/waterfall-analysis' },
-  { label: 'Capital Raising', href: '/capital-raising' },
+  { label: 'Digital Asset Valuation', href: '/digital-asset-valuation' },
   { label: 'Term Sheet Negotiation', href: '/term-sheet-negotiation' },
 ];
 

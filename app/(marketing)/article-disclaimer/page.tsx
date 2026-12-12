@@ -202,7 +202,7 @@ export default function ArticleDisclaimerPage() {
                 </div>
                 <div className="flex items-start gap-2 rounded-lg border border-gray-200 p-3">
                   <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-emerald-600" />
-                  <span className="text-sm text-gray-700">Capital Raising Advisory</span>
+                  <span className="text-sm text-gray-700">Digital Asset Valuation</span>
                 </div>
                 <div className="flex items-start gap-2 rounded-lg border border-gray-200 p-3">
                   <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-emerald-600" />

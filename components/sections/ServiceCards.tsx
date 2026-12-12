@@ -4,7 +4,7 @@ import {
   Building2,
   BarChart3,
   Calculator,
-  Handshake,
+  Coins,
   Globe,
   DollarSign,
   Clock,
@@ -17,7 +17,7 @@ const iconMap: Record<string, React.ReactNode> = {
   Building2: <Building2 className="w-6 h-6 text-maroon" />,
   BarChart3: <BarChart3 className="w-6 h-6 text-maroon" />,
   Calculator: <Calculator className="w-6 h-6 text-maroon" />,
-  Handshake: <Handshake className="w-6 h-6 text-maroon" />,
+  Coins: <Coins className="w-6 h-6 text-maroon" />,
   Globe: <Globe className="w-6 h-6 text-maroon" />,
 };
 

@@ -96,7 +96,7 @@ export default function TermsOfServicePage() {
                   <strong>Company Valuations:</strong> Business valuation for various purposes
                 </li>
                 <li>
-                  <strong>Capital Raising Advisory:</strong> Strategic fundraising guidance
+                  <strong>Digital Asset Valuation:</strong> Fair value of tokens and other digital assets
                 </li>
                 <li>
                   <strong>Waterfall Analysis:</strong> Exit scenario modeling and analysis

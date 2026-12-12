@@ -11,7 +11,7 @@ import {
   Gavel,
   Building2,
   Droplets,
-  Handshake,
+  Coins,
   Calculator,
   HelpCircle,
 } from 'lucide-react';
@@ -44,7 +44,7 @@ const SERVICE_OPTIONS = [
   { value: '409a-valuation', label: '409A Valuation', description: 'IRS-compliant equity valuation', Icon: Gavel },
   { value: 'company-valuation', label: 'Company Valuation', description: 'Business valuation for M&A', Icon: Building2 },
   { value: 'waterfall-analysis', label: 'Waterfall Analysis', description: 'Exit scenario modeling', Icon: Droplets },
-  { value: 'capital-raising', label: 'Capital Raising', description: 'Fundraising advisory', Icon: Handshake },
+  { value: 'digital-asset-valuation', label: 'Digital Asset Valuation', description: 'Token and crypto fair value', Icon: Coins },
   { value: 'financial-modeling', label: 'Financial Modeling', description: 'Custom financial models', Icon: Calculator },
   { value: 'other', label: 'Other / Not Sure', description: "Let's discuss your needs", Icon: HelpCircle },
 ] as const;

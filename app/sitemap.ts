@@ -15,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Service pages
     { url: `${BASE_URL}/409a-valuation`, lastModified, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/company-valuation`, lastModified, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE_URL}/capital-raising`, lastModified, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/digital-asset-valuation`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/waterfall-analysis`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/transfer-pricing-studies`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/term-sheet-negotiation`, lastModified, changeFrequency: "monthly", priority: 0.8 },

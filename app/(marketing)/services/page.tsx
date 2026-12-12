@@ -4,7 +4,7 @@ import {
   Gavel,
   Building2,
   Droplets,
-  Handshake,
+  Coins,
   Calculator,
   Globe,
   PieChart,
@@ -24,7 +24,7 @@ export function generateMetadata(): Metadata {
   return {
     title: 'Financial Advisory Services',
     description:
-      'Comprehensive financial advisory services including 409A valuations, company valuations, capital raising, waterfall analysis, transfer pricing, and term sheet negotiation.',
+      'Comprehensive financial advisory services including 409A valuations, company valuations, digital asset valuation, waterfall analysis, transfer pricing, and term sheet negotiation.',
   };
 }
 
@@ -83,21 +83,21 @@ const coreServices = [
     href: '/waterfall-analysis',
   },
   {
-    icon: Handshake,
-    title: 'Capital Raising Advisory',
-    badge: 'Expert Guidance',
+    icon: Coins,
+    title: 'Digital Asset & Crypto Valuation',
+    badge: 'On-Chain Evidence',
     badgeColor: 'bg-maroon/10 text-maroon',
     description:
-      'Strategic advisory for capital raises, investor engagement, and fundraising processes with 15+ years of experience in venture capital.',
-    priceRange: '$3,000 - $12,000',
-    timeline: '3-6 weeks',
+      'Fair value for thinly traded tokens, tokens with no market yet, and large or restricted positions, under ASC 820 and IFRS 13.',
+    priceRange: 'Custom quote',
+    timeline: 'Scoped per engagement',
     features: [
-      'Fundraising strategy',
-      'Investor outreach support',
-      'Term sheet negotiation',
-      'Due diligence support',
+      'Active market assessment',
+      'Fair value hierarchy classification',
+      'Marketability discounts',
+      'Audit and tax support',
     ],
-    href: '/capital-raising',
+    href: '/digital-asset-valuation',
   },
 ];
 
@@ -196,7 +196,7 @@ const pricingComparison = [
   { service: '409A Valuation', timeline: '1-2 weeks turnaround', price: '$2,500 - $7,500' },
   { service: 'Company Valuation', timeline: '2-4 weeks turnaround', price: '$5,000 - $15,000' },
   { service: 'Waterfall Analysis', timeline: '1-2 weeks turnaround', price: '$1,500 - $5,000' },
-  { service: 'Capital Advisory', timeline: '3-6 weeks engagement', price: '$3,000 - $12,000' },
+  { service: 'Digital Asset Valuation', timeline: 'Scoped per engagement', price: 'Custom quote' },
 ];
 
 /* -------------------------------------------------------------------------- */

@@ -7,7 +7,7 @@ const serviceOptions = [
   '409A Valuation',
   'Company Valuation',
   'Exit Waterfall Analysis',
-  'Capital Raising',
+  'Digital Asset Valuation',
   'Transfer Pricing',
   'Other',
 ];

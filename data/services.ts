@@ -50,14 +50,14 @@ export const services: Service[] = [
     href: '/calculators',
   },
   {
-    id: 'capital-raising',
-    title: 'Capital Raising Advisory',
+    id: 'digital-asset-valuation',
+    title: 'Digital Asset & Crypto Valuation',
     description:
-      'Strategic advisory for capital raises and investor engagement with 15+ years of experience.',
-    icon: 'Handshake',
-    priceRange: '$3,000 - $12,000',
-    timeline: '3-6 weeks',
-    href: '/capital-raising',
+      'Fair value for thinly traded tokens, tokens with no market yet, and large or restricted positions, backed by on-chain evidence.',
+    icon: 'Coins',
+    priceRange: 'Custom quote',
+    timeline: 'Scoped per engagement',
+    href: '/digital-asset-valuation',
   },
   {
     id: 'transfer-pricing',

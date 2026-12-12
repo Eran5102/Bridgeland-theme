@@ -11,7 +11,7 @@ import {
   Scale,
   Building2,
   BarChart3,
-  Handshake,
+  Coins,
   Calculator,
   Globe,
 } from 'lucide-react';
@@ -23,7 +23,7 @@ const serviceItems = [
   { label: '409A Valuation', href: '/409a-valuation', Icon: Scale },
   { label: 'Company Valuation', href: '/company-valuation', Icon: Building2 },
   { label: 'Exit Waterfall', href: '/waterfall-analysis', Icon: BarChart3 },
-  { label: 'Capital Raising', href: '/capital-raising', Icon: Handshake },
+  { label: 'Digital Assets', href: '/digital-asset-valuation', Icon: Coins },
   { label: 'Calculators', href: '/calculators', Icon: Calculator },
   { label: 'Transfer Pricing', href: '/transfer-pricing-studies', Icon: Globe },
 ];
