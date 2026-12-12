@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, Calendar, Clock, User, ChevronRight } from 'lucide-react';
 import JsonLd from '@/components/seo/JsonLd';
+import { company } from '@/data/company';
 
 /* --------------------------------------------------------------------------
    Metadata
@@ -297,9 +298,9 @@ export default function ArticleSeriesAFundraising() {
               to pitch deck development and investor introduction preparation.
             </p>
             <div className="mt-6 flex flex-wrap gap-4">
-              <Link href="/contact-us" className="inline-flex items-center gap-2 rounded-lg bg-maroon px-5 py-2.5 font-semibold text-white transition hover:bg-maroon-dark">
+              <a href={company.booking.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg bg-maroon px-5 py-2.5 font-semibold text-white transition hover:bg-maroon-dark">
                 Schedule Strategy Session
-              </Link>
+              </a>
               <Link href="/insights" className="inline-flex items-center gap-2 rounded-lg border-2 border-gray-300 px-5 py-2.5 font-semibold text-gray-700 transition hover:border-maroon hover:text-maroon">
                 <ArrowLeft className="h-4 w-4" />Back to Insights
               </Link>

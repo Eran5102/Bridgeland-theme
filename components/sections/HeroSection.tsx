@@ -35,7 +35,7 @@ export default function HeroSection() {
 
             <div className="flex flex-wrap gap-3">
               <a
-                href={company.calendly.url}
+                href={company.booking.url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-maroon text-white px-7 py-3 rounded-lg text-lg font-semibold shadow-md hover:bg-maroon-dark hover:shadow-lg transition-all duration-200"

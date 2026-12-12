@@ -11,6 +11,7 @@ import {
   FileText,
   CheckCircle2,
 } from 'lucide-react';
+import { company } from '@/data/company';
 
 export const metadata: Metadata = {
   title: 'Article Disclaimer | Bridgeland Advisors',
@@ -53,9 +54,9 @@ export default function ArticleDisclaimerPage() {
               <p className="text-gray-700">
                 <strong>Important:</strong> For accurate, current regulatory information and
                 professional valuation services tailored to your specific situation, please{' '}
-                <Link href="/contact" className="font-semibold text-maroon hover:underline">
+                <a href={company.booking.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-maroon hover:underline">
                   contact our team directly
-                </Link>
+                </a>
                 .
               </p>
             </div>
@@ -201,7 +202,7 @@ export default function ArticleDisclaimerPage() {
                 </div>
                 <div className="flex items-start gap-2 rounded-lg border border-gray-200 p-3">
                   <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-emerald-600" />
-                  <span className="text-sm text-gray-700">Capital Raising Advisory</span>
+                  <span className="text-sm text-gray-700">Digital Asset Valuation</span>
                 </div>
                 <div className="flex items-start gap-2 rounded-lg border border-gray-200 p-3">
                   <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-emerald-600" />
@@ -269,12 +270,14 @@ export default function ArticleDisclaimerPage() {
                 >
                   Terms of Service
                 </Link>
-                <Link
-                  href="/contact"
+                <a
+                  href={company.booking.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center rounded-lg bg-maroon px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-maroon-dark"
                 >
                   Contact Us
-                </Link>
+                </a>
               </div>
             </div>
           </div>

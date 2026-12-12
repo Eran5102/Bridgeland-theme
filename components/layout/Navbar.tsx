@@ -11,19 +11,19 @@ import {
   Scale,
   Building2,
   BarChart3,
-  Handshake,
+  Coins,
   Calculator,
   Globe,
 } from 'lucide-react';
-import { openCalendly } from '@/components/features/CalendlyPopup';
 import { useContactModal } from '@/components/features/ContactModalProvider';
+import { company } from '@/data/company';
 
 /* ---------- data ---------- */
 const serviceItems = [
   { label: '409A Valuation', href: '/409a-valuation', Icon: Scale },
   { label: 'Company Valuation', href: '/company-valuation', Icon: Building2 },
   { label: 'Exit Waterfall', href: '/waterfall-analysis', Icon: BarChart3 },
-  { label: 'Capital Raising', href: '/capital-raising', Icon: Handshake },
+  { label: 'Digital Assets', href: '/digital-asset-valuation', Icon: Coins },
   { label: 'Calculators', href: '/calculators', Icon: Calculator },
   { label: 'Transfer Pricing', href: '/transfer-pricing-studies', Icon: Globe },
 ];
@@ -188,13 +188,15 @@ export default function Navbar() {
             )}
 
             {/* CTA */}
-            <button
-              onClick={openCalendly}
+            <a
+              href={company.booking.url}
+              target="_blank"
+              rel="noopener noreferrer"
               className="ml-4 inline-flex items-center gap-2 px-5 py-2.5 bg-maroon text-white text-sm font-semibold rounded-lg shadow-sm hover:bg-maroon-dark hover:shadow-md transition-all duration-200 cursor-pointer"
             >
               <Calendar className="w-4 h-4" />
               Schedule Consultation
-            </button>
+            </a>
           </nav>
 
           {/* ---- Mobile hamburger ---- */}
@@ -293,16 +295,16 @@ export default function Navbar() {
 
           {/* Mobile CTA */}
           <div className="pt-4">
-            <button
-              onClick={() => {
-                closeMobile();
-                openCalendly();
-              }}
+            <a
+              href={company.booking.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={closeMobile}
               className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 bg-maroon text-white font-semibold rounded-lg shadow-sm hover:bg-maroon-dark transition-colors cursor-pointer"
             >
               <Calendar className="w-5 h-5" />
               Schedule Consultation
-            </button>
+            </a>
           </div>
         </nav>
       </div>

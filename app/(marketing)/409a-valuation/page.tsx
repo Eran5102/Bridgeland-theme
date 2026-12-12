@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import {
   Shield,
   Clock,
@@ -177,6 +176,15 @@ export default function FourZeroNineAValuationPage() {
               </p>
               <div className="flex flex-wrap gap-3">
                 <a
+                  href={company.booking.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-amber-400 text-gray-900 px-6 py-3 rounded-lg font-semibold hover:bg-amber-300 transition-colors"
+                >
+                  <Calendar className="w-5 h-5" />
+                  Book a free 30-minute call
+                </a>
+                <a
                   href="#pricing"
                   className="inline-flex items-center gap-2 bg-white text-maroon px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
                 >
@@ -331,12 +339,14 @@ export default function FourZeroNineAValuationPage() {
                       </li>
                     ))}
                   </ul>
-                  <Link
-                    href="/contact"
+                  <a
+                    href={company.booking.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="block w-full bg-maroon text-white py-2.5 rounded-lg font-semibold hover:bg-maroon-dark transition-colors text-center"
                   >
                     Get Started
-                  </Link>
+                  </a>
                 </div>
               </div>
             ))}
@@ -423,8 +433,17 @@ export default function FourZeroNineAValuationPage() {
 
           <div className="flex flex-wrap gap-4 justify-center mb-8">
             <a
-              href={company.phone.il.href}
+              href={company.booking.url}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-white text-maroon px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
+            >
+              <Calendar className="w-5 h-5" />
+              Book a free 30-minute call
+            </a>
+            <a
+              href={company.phone.il.href}
+              className="inline-flex items-center gap-2 border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white/10 transition-colors"
             >
               <Phone className="w-5 h-5" />
               Call {company.phone.il.display}
@@ -452,6 +471,19 @@ export default function FourZeroNineAValuationPage() {
               <div className="text-sm">IRS Compliant</div>
             </div>
           </div>
+
+          <p className="mt-8 text-sm text-white/70">
+            Keeping your cap table in a spreadsheet? You can manage it free on{' '}
+            <a
+              href={company.value8.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-white underline hover:text-gold"
+            >
+              Value8
+            </a>
+            .
+          </p>
         </div>
       </section>
     </>

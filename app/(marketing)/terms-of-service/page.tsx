@@ -25,6 +25,7 @@ import {
   Mail,
   Scale,
 } from 'lucide-react';
+import { company } from '@/data/company';
 
 export const metadata: Metadata = {
   title: 'Terms of Service | Bridgeland Advisors',
@@ -95,7 +96,7 @@ export default function TermsOfServicePage() {
                   <strong>Company Valuations:</strong> Business valuation for various purposes
                 </li>
                 <li>
-                  <strong>Capital Raising Advisory:</strong> Strategic fundraising guidance
+                  <strong>Digital Asset Valuation:</strong> Fair value of tokens and other digital assets
                 </li>
                 <li>
                   <strong>Waterfall Analysis:</strong> Exit scenario modeling and analysis
@@ -605,12 +606,14 @@ export default function TermsOfServicePage() {
                 >
                   View Privacy Policy
                 </Link>
-                <Link
-                  href="/contact"
+                <a
+                  href={company.booking.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center rounded-lg border border-maroon px-4 py-2 text-sm font-medium text-maroon transition-colors hover:bg-maroon hover:text-white"
                 >
                   Contact Us
-                </Link>
+                </a>
                 <Link
                   href="/"
                   className="inline-flex items-center rounded-lg bg-maroon px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-maroon-dark"
