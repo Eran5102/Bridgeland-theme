@@ -341,12 +341,14 @@ export default function ServicesPage() {
                     Learn More
                   </Link>
                 ) : (
-                  <Link
-                    href="/contact"
+                  <a
+                    href={company.booking.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-sm text-maroon font-semibold border border-maroon rounded-lg px-4 py-2 hover:bg-maroon hover:text-white transition-colors"
                   >
                     Get Quote
-                  </Link>
+                  </a>
                 )}
               </div>
             ))}
@@ -420,12 +422,14 @@ export default function ServicesPage() {
                 ))}
               </div>
               <div className="text-center mt-6">
-                <Link
-                  href="/contact"
+                <a
+                  href={company.booking.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-maroon text-white px-6 py-2.5 rounded-lg font-semibold hover:bg-maroon-dark transition-colors"
                 >
                   Get Custom Quote
-                </Link>
+                </a>
               </div>
             </div>
           </div>
@@ -461,7 +465,7 @@ export default function ServicesPage() {
               Email Consultation
             </a>
             <a
-              href={company.calendly.url}
+              href={company.booking.url}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white/10 transition-colors"

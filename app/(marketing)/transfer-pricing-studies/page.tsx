@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import {
   Globe,
   Scale,
@@ -276,7 +275,7 @@ export default function TransferPricingPage() {
                   Get Pricing
                 </a>
                 <a
-                  href={company.calendly.url}
+                  href={company.booking.url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white/10 transition-colors"
@@ -553,7 +552,7 @@ export default function TransferPricingPage() {
                     ))}
                   </ul>
                   <a
-                    href={company.calendly.url}
+                    href={company.booking.url}
                     target="_blank"
                     rel="noopener noreferrer"
                     className={`block w-full py-2.5 rounded-lg font-semibold transition-colors text-center ${
@@ -627,7 +626,7 @@ export default function TransferPricingPage() {
 
           <div className="flex flex-wrap gap-4 justify-center">
             <a
-              href={company.calendly.url}
+              href={company.booking.url}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-white text-maroon px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
@@ -635,13 +634,13 @@ export default function TransferPricingPage() {
               <Calendar className="w-5 h-5" />
               Schedule Consultation
             </a>
-            <Link
-              href="/contact"
+            <a
+              href={`mailto:${company.email.primary}`}
               className="inline-flex items-center gap-2 border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white/10 transition-colors"
             >
               <Mail className="w-5 h-5" />
               Email Us
-            </Link>
+            </a>
           </div>
         </div>
       </section>

@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import {
   Scale,
   Shield,
@@ -176,7 +175,7 @@ export default function TermSheetNegotiationPage() {
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
             <a
-              href={company.calendly.url}
+              href={company.booking.url}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-white text-maroon px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
@@ -311,8 +310,10 @@ export default function TermSheetNegotiationPage() {
                       </li>
                     ))}
                   </ul>
-                  <Link
-                    href="/contact"
+                  <a
+                    href={company.booking.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={`block w-full py-2.5 rounded-lg font-semibold transition-colors text-center ${
                       tier.popular
                         ? 'bg-maroon text-white hover:bg-maroon-dark'
@@ -320,7 +321,7 @@ export default function TermSheetNegotiationPage() {
                     }`}
                   >
                     Get Started
-                  </Link>
+                  </a>
                 </div>
               </div>
             ))}
@@ -384,7 +385,7 @@ export default function TermSheetNegotiationPage() {
               Email Us
             </a>
             <a
-              href={company.calendly.url}
+              href={company.booking.url}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white/10 transition-colors"

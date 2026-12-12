@@ -608,7 +608,7 @@ export default function AboutPage() {
               <h4 className="text-2xl font-bold mb-6">Get in Touch</h4>
               <div className="space-y-3">
                 <a
-                  href={company.calendly.url}
+                  href={company.booking.url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 bg-maroon text-white py-3 rounded-lg font-semibold hover:bg-maroon-dark transition-colors w-full"

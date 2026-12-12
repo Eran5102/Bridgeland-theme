@@ -14,6 +14,7 @@ import {
 import VCMethodCalculator from '@/components/forms/VCMethodCalculator';
 import ScorecardCalculator from '@/components/forms/ScorecardCalculator';
 import DCFCalculator from '@/components/forms/DCFCalculator';
+import { company } from '@/data/company';
 
 export const metadata: Metadata = {
   title: 'Interactive Valuation Calculators | Bridgeland Advisors',
@@ -45,13 +46,15 @@ export default function CalculatorsPage() {
                   <Calculator className="mr-2 h-5 w-5" />
                   Start Calculating
                 </a>
-                <Link
-                  href="/contact"
+                <a
+                  href={company.booking.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center rounded-lg border-2 border-maroon px-6 py-3 text-lg font-semibold text-maroon transition-colors hover:bg-maroon hover:text-white"
                 >
                   <Phone className="mr-2 h-5 w-5" />
                   Get Professional Analysis
-                </Link>
+                </a>
               </div>
             </div>
 
@@ -201,9 +204,9 @@ export default function CalculatorsPage() {
               </li>
               <li>
                 For formal valuations, please{' '}
-                <Link href="/contact" className="font-semibold text-maroon hover:underline">
+                <a href={company.booking.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-maroon hover:underline">
                   contact our team
-                </Link>
+                </a>
               </li>
             </ul>
           </div>
@@ -235,13 +238,15 @@ export default function CalculatorsPage() {
               <Building2 className="mr-2 h-5 w-5" />
               Company Valuation
             </Link>
-            <Link
-              href="/contact"
+            <a
+              href={company.booking.url}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center rounded-lg bg-emerald-600 px-6 py-3 text-lg font-semibold text-white shadow-md transition-colors hover:bg-emerald-700"
             >
               <CalendarCheck className="mr-2 h-5 w-5" />
               Schedule Consultation
-            </Link>
+            </a>
           </div>
         </div>
       </section>

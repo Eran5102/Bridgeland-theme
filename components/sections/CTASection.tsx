@@ -35,7 +35,7 @@ export default function CTASection() {
               Send Email
             </a>
             <a
-              href={company.calendly.url}
+              href={company.booking.url}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 border-2 border-white text-white px-7 py-3 rounded-lg text-lg font-semibold hover:bg-white/10 transition-colors duration-200"

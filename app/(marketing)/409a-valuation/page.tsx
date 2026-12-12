@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import {
   Shield,
   Clock,
@@ -177,6 +176,15 @@ export default function FourZeroNineAValuationPage() {
               </p>
               <div className="flex flex-wrap gap-3">
                 <a
+                  href={company.booking.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-amber-400 text-gray-900 px-6 py-3 rounded-lg font-semibold hover:bg-amber-300 transition-colors"
+                >
+                  <Calendar className="w-5 h-5" />
+                  Book a free 30-minute call
+                </a>
+                <a
                   href="#pricing"
                   className="inline-flex items-center gap-2 bg-white text-maroon px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
                 >
@@ -331,12 +339,14 @@ export default function FourZeroNineAValuationPage() {
                       </li>
                     ))}
                   </ul>
-                  <Link
-                    href="/contact"
+                  <a
+                    href={company.booking.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="block w-full bg-maroon text-white py-2.5 rounded-lg font-semibold hover:bg-maroon-dark transition-colors text-center"
                   >
                     Get Started
-                  </Link>
+                  </a>
                 </div>
               </div>
             ))}

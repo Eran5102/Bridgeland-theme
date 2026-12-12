@@ -385,7 +385,7 @@ export default function ResourcesPage() {
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
             <a
-              href={company.calendly.url}
+              href={company.booking.url}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-white text-maroon px-6 py-3 rounded-lg font-semibold shadow-sm hover:bg-gray-100 transition-colors duration-200"

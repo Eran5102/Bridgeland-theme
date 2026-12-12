@@ -140,12 +140,6 @@ export default function RootLayout({
       className={`${sourceSerif.variable} ${sourceSans.variable} ${inter.variable} h-full antialiased`}
     >
       <head>
-        {/* Calendly widget CSS */}
-        <link
-          href="https://assets.calendly.com/assets/external/widget.css"
-          rel="stylesheet"
-        />
-
         {/* Organization JSON-LD */}
         <script
           type="application/ld+json"

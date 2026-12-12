@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Newspaper, BookOpen, TrendingUp, Shield, Wrench } from 'lucide-react';
+import { company } from '@/data/company';
 
 /* --------------------------------------------------------------------------
    Metadata
@@ -324,12 +325,14 @@ export default function InsightsPage() {
             discuss your needs.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <Link
-              href="/contact-us"
+            <a
+              href={company.booking.url}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-lg bg-maroon px-6 py-3 font-semibold text-white shadow-lg transition hover:bg-maroon-dark"
             >
               Schedule Consultation
-            </Link>
+            </a>
             <a
               href="tel:+972-50-6842937"
               className="inline-flex items-center gap-2 rounded-lg border-2 border-maroon px-6 py-3 font-semibold text-maroon transition hover:bg-maroon hover:text-white"

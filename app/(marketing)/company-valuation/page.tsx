@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import {
   Handshake,
   TrendingUp,
@@ -400,12 +399,14 @@ export default function CompanyValuationPage() {
                       </li>
                     ))}
                   </ul>
-                  <Link
-                    href="/contact"
+                  <a
+                    href={company.booking.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="block w-full bg-maroon text-white py-2.5 rounded-lg font-semibold hover:bg-maroon-dark transition-colors text-center"
                   >
                     Get Started
-                  </Link>
+                  </a>
                 </div>
               </div>
             ))}
