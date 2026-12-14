@@ -27,6 +27,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/insights`, lastModified, changeFrequency: "weekly", priority: 0.7 },
 
     // Blog articles
+    { url: `${BASE_URL}/insights/409a-after-safe`, lastModified, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/insights/pre-seed-409a-first-option-grant`, lastModified, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/insights/409a-israeli-startups`, lastModified, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/insights/409a-valuation-cost`, lastModified, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/insights/options-without-valid-409a`, lastModified, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/insights/2025-409a-valuation-changes`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE_URL}/insights/2025-sec-updates-private-markets`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE_URL}/insights/2025-startup-valuation-outlook`, lastModified, changeFrequency: "monthly", priority: 0.6 },

@@ -11,6 +11,56 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "409a-after-safe",
+    title: "Do You Need a 409A Valuation After Raising a SAFE?",
+    description:
+      "Raised on a SAFE and planning option grants? When you need a 409A, why your SAFE cap isn't your strike price, and what to send your appraiser.",
+    category: '409A',
+    date: 'December 14, 2026',
+    readTime: "3 min read",
+    author: 'Eran Ben-Avi',
+  },
+  {
+    slug: "pre-seed-409a-first-option-grant",
+    title: "Does a Pre-Seed Startup Need a 409A? Timing Your First Option Grant",
+    description:
+      "You don't need a 409A to incorporate or raise a SAFE. You do before your first option grant. What triggers it, the options, and a pre-grant checklist.",
+    category: '409A',
+    date: 'December 14, 2026',
+    readTime: "3 min read",
+    author: 'Eran Ben-Avi',
+  },
+  {
+    slug: "409a-israeli-startups",
+    title: "409A for Israeli Startups: What Changes When You Hire Your First US Employee",
+    description:
+      "Section 102 covers your Israeli team, not US hires. When an Israeli startup needs a 409A, why two strike prices can be normal, and how to set it up.",
+    category: '409A',
+    date: 'December 14, 2026',
+    readTime: "3 min read",
+    author: 'Eran Ben-Avi',
+  },
+  {
+    slug: "409a-valuation-cost",
+    title: "How Much Does a 409A Valuation Cost in 2026? Prices by Stage, and What Drives Them",
+    description:
+      "409A prices in 2026 by stage, what pushes a quote up, why \"free\" 409As aren't free, and six questions to ask before you pick a valuation provider.",
+    category: '409A',
+    date: 'December 14, 2026',
+    readTime: "3 min read",
+    author: 'Eran Ben-Avi',
+  },
+  {
+    slug: "options-without-valid-409a",
+    title: "Granted Options Without a Valid 409A? What It Means for Your Team and How to Fix It",
+    description:
+      "No 409A, an expired one, or a round since your last valuation? What it means for employees' taxes, how founders fix it, and what resets the 12 months.",
+    category: '409A',
+    date: 'December 14, 2026',
+    readTime: "3 min read",
+    author: 'Eran Ben-Avi',
+  },
+  {
     slug: '2025-startup-valuation-outlook',
     title: '2025 Startup Valuation Outlook: Key Trends Shaping the Market',
     description:
