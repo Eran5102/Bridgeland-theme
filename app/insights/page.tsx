@@ -50,6 +50,61 @@ const featuredArticle: Article = {
 
 const articles: Article[] = [
   {
+    slug: "409a-after-safe",
+    title: "Do You Need a 409A Valuation After Raising a SAFE?",
+    excerpt:
+      "Raised on a SAFE and planning option grants? When you need a 409A, why your SAFE cap isn't your strike price, and what to send your appraiser.",
+    date: 'Dec 14, 2026',
+    readTime: "3 min read",
+    category: '409A',
+    categoryColor: 'bg-maroon/10 text-maroon',
+    isNew: true,
+  },
+  {
+    slug: "pre-seed-409a-first-option-grant",
+    title: "Does a Pre-Seed Startup Need a 409A? Timing Your First Option Grant",
+    excerpt:
+      "You don't need a 409A to incorporate or raise a SAFE. You do before your first option grant. What triggers it, the options, and a pre-grant checklist.",
+    date: 'Dec 14, 2026',
+    readTime: "3 min read",
+    category: '409A',
+    categoryColor: 'bg-maroon/10 text-maroon',
+    isNew: true,
+  },
+  {
+    slug: "409a-israeli-startups",
+    title: "409A for Israeli Startups: What Changes When You Hire Your First US Employee",
+    excerpt:
+      "Section 102 covers your Israeli team, not US hires. When an Israeli startup needs a 409A, why two strike prices can be normal, and how to set it up.",
+    date: 'Dec 14, 2026',
+    readTime: "3 min read",
+    category: '409A',
+    categoryColor: 'bg-maroon/10 text-maroon',
+    isNew: true,
+  },
+  {
+    slug: "409a-valuation-cost",
+    title: "How Much Does a 409A Valuation Cost in 2026? Prices by Stage, and What Drives Them",
+    excerpt:
+      "409A prices in 2026 by stage, what pushes a quote up, why \"free\" 409As aren't free, and six questions to ask before you pick a valuation provider.",
+    date: 'Dec 14, 2026',
+    readTime: "3 min read",
+    category: '409A',
+    categoryColor: 'bg-maroon/10 text-maroon',
+    isNew: true,
+  },
+  {
+    slug: "options-without-valid-409a",
+    title: "Granted Options Without a Valid 409A? What It Means for Your Team and How to Fix It",
+    excerpt:
+      "No 409A, an expired one, or a round since your last valuation? What it means for employees' taxes, how founders fix it, and what resets the 12 months.",
+    date: 'Dec 14, 2026',
+    readTime: "3 min read",
+    category: '409A',
+    categoryColor: 'bg-maroon/10 text-maroon',
+    isNew: true,
+  },
+  {
     slug: 'ai-impact-startup-valuations',
     title: "AI's Impact on Startup Valuations: The 2025 Reality",
     excerpt:
